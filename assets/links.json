@@ -1,0 +1,37 @@
+{
+  "title": "kuoo OpenClaw Nav",
+  "groups": [
+    {
+      "title": "OpenClaw",
+      "items": [
+        {"title": "OpenClaw Docs", "url": "https://docs.openclaw.ai", "desc": "Official documentation"},
+        {"title": "OpenClaw GitHub", "url": "https://github.com/openclaw/openclaw", "desc": "Source repo"},
+        {"title": "Dashboard (local)", "url": "http://127.0.0.1:18789/", "desc": "Local control UI"}
+      ]
+    },
+    {
+      "title": "三省六部 / Edict",
+      "items": [
+        {"title": "Edict Repo", "url": "https://github.com/cft0808/edict", "desc": "Kanban + scheduler"}
+      ]
+    },
+    {
+      "title": "ocbridge / RouteA",
+      "items": [
+        {"title": "opencode-openclaw-collab", "url": "https://github.com/duoglas/opencode-openclaw-collab", "desc": "ocbridge + plugin"}
+      ]
+    },
+    {
+      "title": "NATS",
+      "items": [
+        {"title": "NATS", "url": "https://nats.io", "desc": "Messaging"}
+      ]
+    },
+    {
+      "title": "Community",
+      "items": [
+        {"title": "OpenClaw Discord", "url": "https://discord.com/invite/clawd", "desc": "Community"}
+      ]
+    }
+  ]
+}
